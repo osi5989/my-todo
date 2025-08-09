@@ -1,0 +1,18 @@
+.filter-toolbar {
+  margin: 10px 0;
+  
+}
+
+.filter-toolbar button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  cursor: pointer;
+}
+
+.filter-toolbar .selected {
+  background-color: rgb(188, 193, 255);
+  color: white;
+  border: 1px solid;
+}

@@ -1,0 +1,15 @@
+.input {
+    border-radius: 5px;
+    border: black solid 0.5px;
+    font-family: cursive;
+    margin: 3px;
+}
+
+.btn {
+    border-radius: 5px;
+    border: black solid 0.5px;
+  
+}
+span {
+    color: black;
+}

@@ -1,0 +1,80 @@
+/* .todo-list {
+  list-style: none;
+  padding: 0;
+  width: 300px;
+  margin: 10px auto;
+  font-family: cursive;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo-item input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.todo-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+} */
+
+.todo-list {
+  list-style: none;
+  padding: 10px;
+  width: 300px;
+  height: 300px;
+  margin: 10px auto;
+  font-family: cursive;
+  background-color: rgb(188, 193, 255); /* צבע תואם לכותרת */
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* כל משימה בודדת */
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    font-family: cursive;
+    color: black;
+}
+
+/* אם המשימה סומנה כ־completed */
+.todo-item.completed span {
+    text-decoration: line-through;
+
+}
+
+/* צ'קבוקס */
+.todo-item input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* כפתור מחיקה */
+.todo-item button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}

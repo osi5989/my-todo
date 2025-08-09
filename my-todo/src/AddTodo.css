@@ -1,0 +1,32 @@
+
+.todo-logic-box {
+  width: 300px;
+  background-color: #f4f4f4;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 10px;
+  font-family: cursive;
+  text-align: center;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.todo-input {
+  width: 65%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: cursive;
+  color: black;
+  font-size: 14px;
+}
+
+.add-btn {
+  padding: 8px 12px;
+  margin-left: 6px;
+  background-color: rgb(188, 193, 255);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: cursive;
+  font-size: 16px;
+}
